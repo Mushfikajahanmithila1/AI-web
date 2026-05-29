@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "GYsEtUSwvZEn00jRq8VD7"
+uri = "file://artifacts/portfolio/public/projects/dev-1.png"
+type = "image"
+title = "SaaS Dashboard Interface"
+
+[[generated]]
+id = "DOzj6nQS9o-XQ0IIGow16"
+uri = "file://artifacts/portfolio/public/projects/dev-2.png"
+type = "image"
+title = "E-commerce app interface"
+
+[[generated]]
+id = "hRwPWGY4C4n85Nlkbj0pu"
+uri = "file://artifacts/portfolio/public/projects/design-1.png"
+type = "image"
+title = "Brand identity presentation"
+
+[[generated]]
+id = "QktenCCeuTzFI1jzf9oGO"
+uri = "file://artifacts/portfolio/public/projects/design-2.png"
+type = "image"
+title = "Event poster design"
+
+[[generated]]
+id = "6TAPcZoewUSwg8GnvTO3T"
+uri = "file://artifacts/portfolio/public/projects/3d-1.png"
+type = "image"
+title = "Abstract 3D render"
+
+[[generated]]
+id = "L1hGewxvFhiu-DMhai2ba"
+uri = "file://artifacts/portfolio/public/projects/3d-2.png"
+type = "image"
+title = "3D character model"
